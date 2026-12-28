@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>GiangMediaUploader — Personal YouTube Publishing Tool</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-hover: #93c5fd;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header, main, footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--text);
+    }
+    nav {
+      display: flex;
+      gap: 1.25rem;
+    }
+    nav a, a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    nav a:hover, a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 0;
+    }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    ul { padding-left: 1.25rem; }
+    footer {
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html">GiangMediaUploader</a>
+    <nav aria-label="Primary navigation">
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>GiangMediaUploader</h1>
+      <p>
+        <strong>GiangMediaUploader</strong> is a private, personal creator utility built to upload,
+        schedule, and verify original educational, science, wildlife, and documentary videos across
+        the creator's own YouTube channels using the official <strong>YouTube Data API v3</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>What This Tool Does</h2>
+      <ul>
+        <li>Uploads rendered video files, thumbnails, descriptions, and Creative Commons attributions to authorized owner channels via OAuth 2.0.</li>
+        <li>Schedules video publication timestamps (<code>publishAt</code>) to match target audience time zones.</li>
+        <li>Reads basic channel and video processing status via read-only API calls to verify successful uploads.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Data Privacy &amp; Google API Compliance</h2>
+      <p>
+        GiangMediaUploader is operated strictly for private, internal channel management. It does
+        not offer public registration, does not collect personal data from external visitors, and
+        never sells, rents, or shares Google user data with third parties.
+      </p>
+      <p>
+        Read our full <a href="./privacy.html">Privacy Policy</a> and
+        <a href="./terms.html">Terms of Service</a>, or contact support at
+        <a href="mailto:maychuvv1n3@gmail.com">maychuvv1n3@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 GiangMediaUploader</span>
+    <span>
+      <a href="./privacy.html">Privacy Policy</a> &middot;
+      <a href="./terms.html">Terms of Service</a>
+    </span>
+  </footer>
+</body>
+</html>
